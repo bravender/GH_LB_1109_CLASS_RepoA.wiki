@@ -5,7 +5,7 @@ For detailed help, please go to:
 
 [Take me to the <company> link](http://www.microsoft.com)
 
-
+LINK1[link 1](xxx)
 
 
 
@@ -14,4 +14,4 @@ For detailed help, please go to:
 
 Notes:
 
-Done in markdown 
+Done in markdown language using tags above...
